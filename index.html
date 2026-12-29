@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР 1. Калькулятор — Золотое Яблоко</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <p class="eyebrow">Лабораторная работа № 1</p>
+      <h1>CALCULATOR</h1>
+      <p class="muted">Веб-калькулятор на HTML и CSS</p>
+      <a class="action" href="#calculator">К калькулятору</a>
+    </div>
+  </section>
+  <header class="header">
+    <a class="logo" href="#top">CALCULATOR</a>
+    <nav><a href="#calculator">Калькулятор</a><a href="#about">О работе</a></nav>
+  </header>
+  <main class="page">
+    <section class="intro" id="calculator">
+      <p class="eyebrow">Лабораторная работа № 1</p>
+      <h2>Калькулятор</h2>
+      <p class="muted">Макет пользовательского интерфейса в стилистике магазина «Золотое Яблоко».</p>
+    </section>
+    <section class="calculator" aria-label="Макет калькулятора">
+      <output class="result" aria-label="Результат">0</output>
+      <div class="buttons">
+        <button type="button" class="fn">√x</button><button type="button" class="fn">x²</button><button type="button" class="fn">1/x</button><button type="button" class="fn">|x|</button>
+        <button type="button" class="special">C</button><button type="button" class="special">+/−</button><button type="button" class="special">%</button><button type="button" class="operator">÷</button>
+        <button type="button">7</button><button type="button">8</button><button type="button">9</button><button type="button" class="operator">×</button>
+        <button type="button">4</button><button type="button">5</button><button type="button">6</button><button type="button" class="operator">−</button>
+        <button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button" class="operator">+</button>
+        <button type="button" class="zero">0</button><button type="button">.</button><button type="button" class="equal">=</button>
+      </div>
+      <p class="hint">В ЛР1 реализована вёрстка. Вычисления добавляются в ЛР2.</p>
+    </section>
+    <section class="about" id="about">
+      <article class="card">
+        <p class="eyebrow">О работе</p>
+        <p><strong>Цель:</strong> освоить <mark>HTML и CSS</mark>, разработав интерфейс калькулятора в стиле «Золотого Яблока».</p>
+        <p>В проекте использованы семантические элементы, CSS Grid, Flexbox, переменные цветов, адаптивная вёрстка и эффекты наведения.</p>
+      </article>
+      <div class="card details">
+        <details><summary>Автор</summary><p>Атаманова Софья Витальевна<br>Группа ИБМ3-54Б</p></details>
+        <details><summary>Цветовая палитра и оформление</summary><div class="palette"><span><i class="swatch dark"></i>#121212</span><span><i class="swatch panel"></i>#1C1C1E</span><span><i class="swatch card-color"></i>#232325</span><span><i class="swatch lime"></i>#C8F031</span><span><i class="swatch hover-color"></i>#A9D021</span></div><p>Скругления, внутренние отступы и состояния hover воспроизводят визуальную концепцию исходного проекта.</p></details>
+      </div>
+      <a class="action" href="#top">Наверх</a>
+    </section>
+  </main>
+  <footer>ЛР выполнена Атамановой Софьей Витальевной, гр. ИБМ3-54Б</footer>
+</body>
+</html>
